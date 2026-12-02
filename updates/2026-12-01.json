@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-01",
+  "intro": "Tuesday tidings! Our guy decked the halls on X with a Christmas-mode profile pic, then hit Stocktwits with $SPY hot takes, from Huang as the new JPOW to one heartfelt evening 'nooooooo'.",
+  "items": [
+    {
+      "platform": "x",
+      "caption": "'Tis the season! The PFP just got its Christmas-mode upgrade. Festive, fabulous, and ready to sleigh the timeline.",
+      "quote": "PFP Updated to Christmas mode",
+      "when": "Tue Dec 1, 8:57 AM CT",
+      "likes": 1,
+      "url": "https://x.com/Kansas_Cash/status/2127779211494518943"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "Breaking market intel: per our guy, the newest Anthropic models say Huang is the new JPOW. Fed meetings may never be the same!",
+      "quote": "$SPY ANthropic reporting that Huang is the new JPOW according to newest models $ANT",
+      "when": "Tue Dec 1, 11:11 AM CT",
+      "likes": 1,
+      "url": "https://stocktwits.com/KansasCash/message/670491262"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "One word, a whole lot of o's: an evening $SPY cry every trader felt deep in their soul. Hang in there, champ!",
+      "quote": "$SPY nooooooo",
+      "when": "Tue Dec 1, 5:50 PM CT",
+      "likes": 2,
+      "url": "https://stocktwits.com/KansasCash/message/670534252"
+    }
+  ]
+}
