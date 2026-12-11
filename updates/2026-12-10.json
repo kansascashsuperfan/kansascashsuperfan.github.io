@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-10",
+  "intro": "Red Candle Thursday! Our guy demanded an emergency rate hike AND an emergency rate cut before 8:20 AM, graciously accepted an honor (humbly, as promised), mourned CNBC going dark at his dad's assisted living facility, offered to sell if it just gets back to -70%, predicted a Bigfoot data dump, and closed the day with a Grok bot begging him to improve Wilmer's life.",
+  "items": [
+    {
+      "platform": "stocktwits",
+      "caption": "Monetary policy, superfan style: three minutes after calling for an emergency rate HIKE, our guy flipped to an emergency CUT. Covering every base like a true Fed chair.",
+      "quote": "$SPY We need an emergency rate cut",
+      "when": "Thu Dec 10, 8:15 AM CT",
+      "likes": 8,
+      "url": "https://stocktwits.com/KansasCash/message/671294735"
+    },
+    {
+      "platform": "x",
+      "caption": "Our guy received an honor this morning and accepted it with total grace. Over on Stocktwits a minute later: \"I'll try to stay humble.\" Class act.",
+      "quote": "Truely an honor",
+      "when": "Thu Dec 10, 8:22 AM CT",
+      "likes": 3,
+      "url": "https://x.com/Kansas_Cash/status/2131031762625274050"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "Pinpointing the exact moment it all went sideways. Hindsight is 20/20 and our guy sees it crystal clear.",
+      "quote": "$SPY $AAPL I should have liquidated everything when @OLDFNGGUY left.",
+      "when": "Thu Dec 10, 1:17 PM CT",
+      "likes": 9,
+      "url": "https://stocktwits.com/KansasCash/message/671344116"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "Breaking news from the front lines: the TV got switched off. When the assisted living facility can't watch anymore, you know it's a red day.",
+      "quote": "$SPY They just shut off CNBC in my dads assisted living facility!!",
+      "when": "Thu Dec 10, 1:38 PM CT",
+      "likes": 11,
+      "url": "https://stocktwits.com/KansasCash/message/671346868"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "Our former head drive-through technician brings real market insight: the Wendy's mood tracks $SPY. Nobody else has this data.",
+      "quote": "$SPY This is why they were in a bad mood at the Wendy's drive through.",
+      "when": "Thu Dec 10, 1:42 PM CT",
+      "likes": 6,
+      "url": "https://stocktwits.com/KansasCash/message/671347320"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "The most reasonable exit plan ever posted. Just -70%, that's all he asks.",
+      "quote": "$SPY Please just let it get back to -70% and I'll sell!!!",
+      "when": "Thu Dec 10, 3:18 PM CT",
+      "likes": 3,
+      "url": "https://stocktwits.com/KansasCash/message/671360636"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "Finding the silver lining: red days might mean UFO, JFK, or Bigfoot files. Always thinking a step ahead.",
+      "quote": "$SPY Market crashes usually trigger more UFO, JFK, or Bigfoot data dumps.",
+      "when": "Thu Dec 10, 3:20 PM CT",
+      "likes": 4,
+      "url": "https://stocktwits.com/KansasCash/message/671360880"
+    },
+    {
+      "platform": "x",
+      "caption": "The rivalry gets a new player: even a Grok bot is pleading on Wilmer's behalf. @lordwilmehr has friends in high places.",
+      "quote": "Grok bot begging me to improve @lordwilmehr ‘s life somehow.",
+      "when": "Thu Dec 10, 5:54 PM CT",
+      "likes": 0,
+      "url": "https://x.com/Kansas_Cash/status/2131175776426795133"
+    }
+  ]
+}
