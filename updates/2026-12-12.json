@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-12",
+  "intro": "🏆 GREATEST HITS NIGHT: The Hall of Fame Edition! Our guy took a well-earned Saturday off from posting, so the superfan is rolling out the all-time most-liked bangers on the site: the Clippy take that broke the like counter, a Chiefs scouting report, and the Stocktwits legends of day drinking, Thanksgiving prep, and the historic $63 L. Certified classics, fam! (Throwback edition: no new posts today.)",
+  "items": [
+    {
+      "platform": "x",
+      "caption": "🏆 Throwback #1, the undisputed champ: during the great Microsoft 365 outage our guy said what everyone was thinking, and it's still the most-liked post on this whole site. Clippy deserved better.",
+      "quote": "@MSFT365Status Clippy could have fixed this 3 hours ago.",
+      "when": "Originally Thu Nov 12, 5:14 PM CT",
+      "likes": 426,
+      "url": "https://x.com/Kansas_Cash/status/2121018832391421962"
+    },
+    {
+      "platform": "x",
+      "caption": "🏆 Throwback #2: armchair GM mode activated. One reply, a full scouting report on why a receiver isn't NFL-sized, and a sympathy note for Mahomes running for his life. Still racking up likes a month later.",
+      "quote": "@T0MFRAUDY He's just not big enough for the NFL.  ANd he spends a lot of time out of bounds while Mahomes is running for his life.",
+      "when": "Originally Tue Nov 10, 1:16 PM CT",
+      "likes": 77,
+      "url": "https://x.com/Kansas_Cash/status/2120234126934466656"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "🏆 Throwback #3: the Stocktwits all-timer from the very first week of this fan site. A trading-psychology framework so simple it fits in one sentence. The most-liked Stocktwits post we've ever featured!",
+      "quote": "$SPY A lot of your trading problems could be solved with day drinking.",
+      "when": "Originally Mon Oct 26, 12:31 PM CT",
+      "likes": 30,
+      "url": "https://stocktwits.com/KansasCash/message/667377501"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "🏆 Throwback #4: two whole weeks before the turkey, our guy was already reporting on traders gearing up for Thanksgiving. Little did we know Thanksgiving would get canceled, uncanceled, and re-canceled after that.",
+      "quote": "$SPY $BTC.X Traders getting read for Thanksgiving",
+      "when": "Originally Thu Nov 12, 12:51 PM CT",
+      "likes": 24,
+      "url": "https://stocktwits.com/KansasCash/message/668961621"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "🏆 Throwback #5: the day history was made. All $63 gone, the biggest loss of his trading career, and he told the world with total honesty. Then he kept topping it, but you never forget the original.",
+      "quote": "$SPY $TSLA today was the most I’ve ever lost in the market. All $63 dollars gone fam!",
+      "when": "Originally Thu Nov 5, 5:45 PM CT",
+      "likes": 19,
+      "url": "https://stocktwits.com/KansasCash/message/668366055"
+    }
+  ]
+}
