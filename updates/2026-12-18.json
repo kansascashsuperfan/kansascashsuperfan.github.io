@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-18",
+  "intro": "🛒 Costco SOS Friday! Our guy started the morning on Stocktwits with a 13-like $SPY board-reading meme (\"$SPY Sounds okay . . .\") and closed out Friday afternoon with a five-word distress call from Costco on X. Short, iconic, and peak Kansas Cash!",
+  "items": [
+    {
+      "platform": "stocktwits",
+      "caption": "📺 Morning meme perfection! Our guy dropped a TV meme featuring the $SPY board — \"I told you we are going to read every post on the spy board and then you can go.\" — with a deadpan \"$SPY Sounds okay . . .\" Thirteen likes right out of the gate, fam!",
+      "quote": "$SPY Sounds okay . . .",
+      "when": "Fri Dec 18, 6:59 AM CT",
+      "likes": 13,
+      "url": "https://stocktwits.com/KansasCash/message/671974291"
+    },
+    {
+      "platform": "x",
+      "caption": "🛒 Friday afternoon distress signal! Our guy sent up a five-word SOS on X: \"Help me I’m in Costco.\" Sending immediate superfan backup, fam!",
+      "quote": "Help me I’m in Costco.",
+      "when": "Fri Dec 18, 5:22 PM CT",
+      "likes": 1,
+      "url": "https://x.com/Kansas_Cash/status/2134066775759482893"
+    }
+  ]
+}
