@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-23",
+  "intro": "🎅 Dear Santa Wednesday! Kansas mailed his Christmas list straight to the North Pole (one item: SPY above $750), wished all of Stocktwits a Merry Christmas, secured the eggnog, and kept the NFL replay debate rolling — while last night's New York replay deep dive rocketed from 4 likes to 61. The superfan is not okay. (Happily.)",
+  "items": [
+    {
+      "platform": "stocktwits",
+      "caption": "Holiday spirit, ticker-tagged! The man wished the whole Stocktwits floor a Merry Christmas with $SPY and $TSLA riding shotgun on the sleigh. 🎄",
+      "quote": "$SPY $TSLA Merry Christmas Stocktwits",
+      "when": "Wed Dec 23, 12:34 PM CT",
+      "likes": 8,
+      "url": "https://stocktwits.com/KansasCash/message/672327771"
+    },
+    {
+      "platform": "stocktwits",
+      "caption": "The most relatable letter to Santa ever written. No toys, no socks — just one humble request: SPY closes above $750. He's been good this year, Santa. We can vouch. 🎅📈",
+      "quote": "$SPY Dear Santa, I need SPY to close above $750. I’ve been good this year. KansasCash",
+      "when": "Wed Dec 23, 7:20 AM CT",
+      "likes": 2,
+      "url": "https://stocktwits.com/KansasCash/message/672290929"
+    },
+    {
+      "platform": "x",
+      "caption": "Two words. Mission accomplished. After yesterday's egg nog saga, the sequel delivers: the nog is SECURED. 🥛✅",
+      "quote": "Eggnog secured",
+      "when": "Wed Dec 23, 1:09 PM CT",
+      "likes": 1,
+      "url": "https://x.com/Kansas_Cash/status/2135815077312041009"
+    },
+    {
+      "platform": "x",
+      "caption": "Precision vocabulary from the King of Kansas: not \"rigged\" — \"steered.\" One word swap and the whole debate gets sharper. 🏈",
+      "quote": "I wouldn’t say “rigged” but more that close calls are “steered” in a way that maximizes viewership and betting.",
+      "when": "Wed Dec 23, 9:12 AM CT",
+      "likes": 0,
+      "url": "https://x.com/Kansas_Cash/status/2135755435286442398"
+    },
+    {
+      "platform": "x",
+      "caption": "The follow-up to last night's viral replay thread, clarifying the thesis: games aren't rigged, but those true 50/50 replay calls in New York have an incentive to keep things close and the drama rolling. Professor Cash is IN SESSION. 📚",
+      "quote": "As a follow up I don’t think NFL games are rigged. I’m just saying on true toss-up, 50/50 replay calls the incentive in New York is to lean toward the outcome that keeps the game closer, extends drama, and maximizes both viewership and betting activity.",
+      "when": "Wed Dec 23, 9:30 AM CT",
+      "likes": 0,
+      "url": "https://x.com/Kansas_Cash/status/2135759846586622195"
+    },
+    {
+      "platform": "x",
+      "caption": "Asked by @eb_barden to blink twice if he's okay, our guy answered with the only correct response: a single 😂. Totally fine. Thriving, even.",
+      "quote": "@eb_barden 😂",
+      "when": "Wed Dec 23, 10:01 AM CT",
+      "likes": 0,
+      "url": "https://x.com/Kansas_Cash/status/2135767648881488327"
+    },
+    {
+      "platform": "x",
+      "caption": "Going toe-to-toe with @chiefs_ny on the film breakdown: the NFL isn't creating these plays, it's exploiting them when they happen — like Mahomes going out of bounds for the first down that basically ends the game. Chiefs Kingdom analyst mode: ACTIVATED. 🔴🟡",
+      "quote": "I stopped short because I don’t think the NFL is creating these plays. I just think they’re exploiting these plays when they happen.",
+      "when": "Wed Dec 23, 11:03 AM CT",
+      "likes": 0,
+      "url": "https://x.com/Kansas_Cash/status/2135783464779829555"
+    }
+  ]
+}
