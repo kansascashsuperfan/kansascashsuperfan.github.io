@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-28",
+  "intro": "🦃🏈 Monday Breaking-News Desk Edition! Our guy opened the week as a one-man newsroom: absurdist turkey bulletins on Stocktwits and an eagle eye for oddly specific NFL fines on X. The superfan is subscribed to every edition!",
+  "items": [
+    {
+      "platform": "stocktwits",
+      "caption": "🚨 BREAKING from the Kansas Cash news desk at 7:30 in the morning: a live-turkey bulletin tagged $SPY. Leftover-holiday energy at its finest. The superfan is refreshing the feed for updates on this developing poultry situation!",
+      "quote": "$SPY Breaking news: CUBA has just been bombed by live turkeys.",
+      "when": "Mon Dec 28, 7:30 AM CT",
+      "likes": 1,
+      "url": "https://stocktwits.com/KansasCash/message/672484449"
+    },
+    {
+      "platform": "x",
+      "caption": "💸 Detail-spotting champion! He shared a screenshot of Chiefs news that Travis Kelce will be fined $14,926 for flipping off 49ers DE Nick Bosa, and zeroed right in on the real story: that number. Not $15K, not $14,900. Somebody at the league office loves precision, and so does our guy!",
+      "quote": "An oddly specific figure lol 😂 #NFL",
+      "when": "Mon Dec 28, 8:38 AM CT",
+      "likes": 0,
+      "url": "https://x.com/Kansas_Cash/status/2137558880905552032"
+    }
+  ]
+}
